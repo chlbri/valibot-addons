@@ -3,6 +3,26 @@
 <br/>
 <br/>
 
+<details>
+<summary>
+
+## **[0.1.0] - 31/03/2026** => _18:36_
+
+</summary>
+
+- Add `create` function — point d'entrée principal de la bibliothèque
+- Add `partialCall` utility — application partielle de fonctions typées
+- Add `identity` helper
+- Add types: `SyncFn`, `SafeFn`, `StrictFn`, `TupleFn`, `AsyncFn`, `AsyncSafeFn`, `AsyncStrictFn`, `AsyncTupleFn`, `Bs`, `Config`, `Parts`, `Diff`
+- Add internal `.bemedev` globals (`expandFn`, type utilities for arrays, strings, numbers, objects, promises, transforms)
+- Add tests for all `create` function cases (33 tests)
+- Update dependencies
+- <u>Test coverage **_100%_**</u>
+
+</details>
+
+<br/>
+
 ### Version [0.0.1] --> _date & hour_
 
 - ✨ Première version de la bibliothèque
