@@ -7,8 +7,8 @@ description:
 
 # Update Docs
 
-Update `CHANGELOG.md` and `README.md` after a version upgrade by analyzing
-recent git commits and comparing versions.
+Update `CHANGELOG.md` and `README.md` after a version upgrade by
+analyzing recent git commits and comparing versions.
 
 ## Usage
 
@@ -79,8 +79,8 @@ git --no-pager diff <last-version-commit>..HEAD -- src/
 <br/>
 ```
 
-Order entries as: Breaking changes → Features → Fixes → Docs → Refactor →
-Dependencies
+Order entries as: Breaking changes → Features → Fixes → Docs → Refactor
+→ Dependencies
 
 3. **Update `README.md`** only if:
    - New features need documentation

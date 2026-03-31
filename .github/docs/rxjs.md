@@ -17,14 +17,17 @@ d'appel déboguables, tout en restant majoritairement rétrocompatible.
 
 ### Caractéristiques principales
 
-- **Programmation réactive** : Utilise des Observables pour gérer les flux
-  de données asynchrones
+- **Programmation réactive** : Utilise des Observables pour gérer les
+  flux de données asynchrones
 - **Composition** : Facilite la composition d'opérations asynchrones
   complexes
-- **Performance améliorée** : ~50% plus petite que les versions précédentes
-- **Meilleur typage** : Support TypeScript natif avec des typages améliorés
+- **Performance améliorée** : ~50% plus petite que les versions
+  précédentes
+- **Meilleur typage** : Support TypeScript natif avec des typages
+  améliorés
 - **APIs cohérentes** : APIs plus consistantes et simplifiées
-- **Modularité** : Structure de fichiers plus modulaire avec divers formats
+- **Modularité** : Structure de fichiers plus modulaire avec divers
+  formats
 
 ## Installation
 
@@ -99,8 +102,8 @@ range(1, 200)
 
 ### Observable
 
-Un Observable représente un flux de données qui peut émettre des valeurs au
-fil du temps :
+Un Observable représente un flux de données qui peut émettre des valeurs
+au fil du temps :
 
 ```javascript
 import { Observable } from 'rxjs';
@@ -166,7 +169,8 @@ subject.next(2);
 
 - `of()` : Crée un Observable à partir de valeurs
 - `from()` : Convertit des arrays, promises, etc. en Observable
-- `interval()` : Émet des valeurs séquentiellement à intervalles réguliers
+- `interval()` : Émet des valeurs séquentiellement à intervalles
+  réguliers
 - `timer()` : Émet après un délai, puis optionnellement à intervalles
 
 ```javascript

@@ -6,7 +6,7 @@ export default defineConfig({
   endOfLine: 'lf',
   htmlWhitespaceSensitivity: 'css',
   bracketSameLine: false,
-  printWidth: 75,
+  printWidth: 72,
   proseWrap: 'always',
   requirePragma: false,
   semi: true,

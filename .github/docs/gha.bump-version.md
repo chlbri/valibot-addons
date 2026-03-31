@@ -3,10 +3,10 @@
 GitHub Action for automated npm version bump.
 
 This Action bumps the version in package.json and pushes it back to the
-repo. It is meant to be used on every successful merge to master but you'll
-need to configure that workflow yourself. You can look to the
-[`.github/workflows/push.yml`](./.github/workflows/push.yml) file in this
-project as an example.
+repo. It is meant to be used on every successful merge to master but
+you'll need to configure that workflow yourself. You can look to the
+[`.github/workflows/push.yml`](./.github/workflows/push.yml) file in
+this project as an example.
 
 **Attention**
 
@@ -41,9 +41,9 @@ Remove the 'actions/setup-node@v1' step from your action.yml file
 ```
 
 ⚠️ **Windows** is not fully supported (see
-[#193](https://github.com/phips28/gh-action-bump-version/issues/193)), if
-someone uses windows, and wants to run this action, happy to review your PR
-;)
+[#193](https://github.com/phips28/gh-action-bump-version/issues/193)),
+if someone uses windows, and wants to run this action, happy to review
+your PR ;)
 
 ### Workflow
 
@@ -51,11 +51,12 @@ someone uses windows, and wants to run this action, happy to review your PR
   release.
   - If the string "BREAKING CHANGE", "major" or the Attention pattern
     `refactor!: drop support for Node 6` is found anywhere in any of the
-    commit messages or descriptions the major version will be incremented.
-  - If a commit message begins with the string "feat" or includes "minor"
-    then the minor version will be increased. This works for most common
-    commit metadata for feature additions: `"feat: new API"` and
-    `"feature: new API"`.
+    commit messages or descriptions the major version will be
+    incremented.
+  - If a commit message begins with the string "feat" or includes
+    "minor" then the minor version will be increased. This works for
+    most common commit metadata for feature additions: `"feat: new API"`
+    and `"feature: new API"`.
   - If a commit message contains the word "pre-alpha" or "pre-beta" or
     "pre-rc" then the pre-release version will be increased (for example
     specifying pre-alpha: 1.6.0-alpha.1 -> 1.6.0-alpha.2 or, specifying
@@ -68,8 +69,8 @@ someone uses windows, and wants to run this action, happy to review your PR
 
 #### **wording:**
 
-Customize the messages that trigger the version bump. It must be a string,
-case sensitive, comma separated (optional). Example:
+Customize the messages that trigger the version bump. It must be a
+string, case sensitive, comma separated (optional). Example:
 
 ```yaml
 - name: 'Automated Version Bump'
@@ -101,7 +102,8 @@ manually running workflow via workflow_dispatch
 
 #### **default:**
 
-Set a default version bump to use (optional - defaults to patch). Example:
+Set a default version bump to use (optional - defaults to patch).
+Example:
 
 ```yaml
 - name: 'Automated Version Bump'
@@ -114,8 +116,8 @@ Set a default version bump to use (optional - defaults to patch). Example:
 
 #### **preid:**
 
-Set a preid value will building prerelease version (optional - defaults to
-'rc'). Example:
+Set a preid value will building prerelease version (optional - defaults
+to 'rc'). Example:
 
 ```yaml
 - name: 'Automated Version Bump'
@@ -168,9 +170,9 @@ The tag is not added to the git repository (optional). Example:
 
 #### **skip-commit:**
 
-No commit is made after the version is bumped (optional). Must be used in
-combination with `skip-tag`, since if there's no commit, there's nothing to
-tag. Example:
+No commit is made after the version is bumped (optional). Must be used
+in combination with `skip-tag`, since if there's no commit, there's
+nothing to tag. Example:
 
 ```yaml
 - name: 'Automated Version Bump'
@@ -223,9 +225,9 @@ Param to use another file for detect version (optional). Example:
 
 #### **TARGET-BRANCH:**
 
-Set a custom target branch to use when bumping the version. Useful in cases
-such as updating the version on master after a tag has been set (optional).
-Example:
+Set a custom target branch to use when bumping the version. Useful in
+cases such as updating the version on master after a tag has been set
+(optional). Example:
 
 ```yaml
 - name: 'Automated Version Bump'
@@ -252,8 +254,8 @@ additional workflows run on push. Example:
 
 #### **bump-policy:**
 
-Set version bump ignore policy. Useful for pull requests between branches
-with version bumps. Options are as follows:
+Set version bump ignore policy. Useful for pull requests between
+branches with version bumps. Options are as follows:
 
 - `'all'` (default): checks all commit messages and skips bump if any
   previous bumps found
@@ -274,8 +276,8 @@ Example:
 
 #### **check-last-commit-only:**
 
-Set check-last-commit-only to only read last commit's message (optional).
-Example:
+Set check-last-commit-only to only read last commit's message
+(optional). Example:
 
 ```yaml
 - name: 'Automated Version Bump'

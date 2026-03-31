@@ -6,7 +6,13 @@ import tsconfig from './tsconfig.json';
 export default defineConfig({
   plugins: [
     aliasTs(tsconfig as any),
-    exclude({ ignoreCoverageFiles: ['**/index.ts'] }),
+    exclude({
+      ignoreCoverageFiles: [
+        '**/index.ts',
+        '.bemedev/**/*.ts',
+        '**/types.ts',
+      ],
+    }),
   ],
   test: {
     bail: 10,
